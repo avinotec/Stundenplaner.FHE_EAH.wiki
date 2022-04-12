@@ -50,7 +50,7 @@ public class TimeTableStudyProgramVo implements Parcelable {
 
     //Getter and Setter
 
-    //methods for implementation of Parcelable not shown here
+    //methods for implementation of Parcelable needed but to simplify not shown here
 
     @SerializedName("stgNameshort")
     private String              mShortTitle;
