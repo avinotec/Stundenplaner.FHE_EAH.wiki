@@ -4,7 +4,7 @@
 Fragments, views, value objects (VO), etc. are named after the level they are belonging to.
 
 - **Canteen**: 
-  - CanteenVo: value object for a particular canteen
+  - CanteenVo: value object for a particular canteen, used in MensaSettings
   - CanteenFragment, CanteenView, etc.: top level elements belonging to the canteen feature
 - **CanteenMenu**: the whole menu of a canteen, composed of a list of CanteenMenuDays
 - **CanteenMenuDay**: the list of dishes offered at a certain day
