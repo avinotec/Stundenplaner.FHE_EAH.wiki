@@ -38,7 +38,7 @@ In case of a feature with a main part and a previous fragment for input dialog (
 If a feature is composed of several parts (e.g. Navigation or MyTimeTable), the name of a file should intuitively make clear which part of the feature the file is belonging to. Especially if the main part is not obvious, then don't name one part FeatureNamePartName and leave another to FeatureName! Example of how it supposed to work: _MyTimeTableOverview_, _MyTimeTableCalendar_, _MyTimeTableDialog_
 
 ## Classes and variables
-We follow the guidelines decribed `[here](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)`
+We follow the guidelines decribed [here](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
 
 We want to point out to this field naming conventions:
 - Non-public, non-static field names start with m
