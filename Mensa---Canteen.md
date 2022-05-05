@@ -11,9 +11,6 @@ Fragments, views, value objects (VO), etc. are named after the level they are be
 - **CanteenDish**: information like price and ingredients of a dish
 - everything that does not belong to the main feature but to the settings contains "CanteenSettings"
 
-!!!!!!!!!! Bild !!!!!!!!!
-
-### Interaction
 
 # API Endpoints
 List of canteens: [http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens](http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens)
