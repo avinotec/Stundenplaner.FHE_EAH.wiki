@@ -1,4 +1,4 @@
-# How event titles are composed
+# How Event Titles are composed
 example: **WI/WIEC(BA)Ma/Ü/04.2**
 - _WI/WIEC(BA)_ -> study program (Bachelor)
 - _Ma_ -> subject
