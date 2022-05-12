@@ -1,3 +1,9 @@
 # Docs
 - [API Calls](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/API-Calls)
 - [Time Table Event Titles](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Composition-of-event-titles)
+- [Retrofit implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
+
+# Help for developers
+- [Naming Convention](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
+- [How to add or remove a feature](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/How-to-add-or-remove-a-feature)
+- [Filestructure Cantee](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
