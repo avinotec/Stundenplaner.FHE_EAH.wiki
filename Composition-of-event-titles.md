@@ -15,6 +15,6 @@ There are a lot of abbreviations for different types of event, such as: APL, B, 
 ### Challenges
 Events with different entry numbers differ in their ID. Which means that events belonging to the same event series like a math practise course, can get different IDs. This is why we need to manually merge the events based on their title.
 
-When cutting the event title, e. g. to remove the study program prefix, we need to know the regex pattern to parse. 
-- For that it is important to know that the study program prefix contains a "/" if the event is registered for multiple study programs, otherwise not. For example: "WI/WIEC(BA)" vs. "WI(BA)".
-- The subject can also contain a "/".
+When cutting the event title, e. g. to remove the study program prefix, we need to know the regex pattern to parse. For that it is important to know that
+- the study program prefix contains a "/" if the event is registered for multiple study programs, otherwise not. For example: "WI/WIEC(BA)" vs. "WI(BA)".
+- the subject can also contain a "/".
