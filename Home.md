@@ -1,1 +1,1 @@
-Welcome to the Stundenplaner.FHE_EAH wiki!
+Welcome to the Wiki of the Stundenplan App from EAH Jena! You can find documentation as well as some help for developers here.
