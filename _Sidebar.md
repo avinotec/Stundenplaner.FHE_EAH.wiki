@@ -6,4 +6,4 @@
 # Help for developers
 - [Naming Convention](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
 - [How to add or remove a feature](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/How-to-add-or-remove-a-feature)
-- [Filestructure Cantee](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
+- [Structure Canteen](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
