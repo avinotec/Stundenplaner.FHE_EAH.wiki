@@ -35,7 +35,7 @@ In case of a single activity/fragment plus a fragment with settings for the feat
 
 In case of a feature with a main part and a previous fragment for input dialog (e.g. TimeTable or Navigation), use **FeatureName** (or the convention for several feature parts decribed further down) for all files concerning the main part and **FeatureNameDialog** for the files concerning the dialog.
 
-If a feature is composed of several parts (e.g. Navigation or MyTimeTable), the name of a file should intuitively make clear which part of the feature the file is belonging to. Especially if the main part is not obvious, then don't name one part FeatureNamePartName and leave another to FeatureName! Example of how it supposed to work: _MyTimeTableOverview_, _MyTimeTableCalendar_, _MyTimeTableDialog_
+If a feature is composed of several parts (e.g. Navigation or MyTimeTable), the name of a file should intuitively make clear which part of the feature the file is belonging to. Especially if the main part is not obvious, then don't name one part FeatureNamePartName and leave another to FeatureName! 
 
 ## Classes and variables
 We follow the guidelines decribed [here](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html).
