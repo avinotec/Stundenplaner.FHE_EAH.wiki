@@ -1,0 +1,2 @@
+![image](https://user-images.githubusercontent.com/87642253/170701756-e3bf002b-4a51-4397-be6f-d7f2def42e0f.png)
+Quelle: [Android Developers](https://android-developers.googleblog.com/2016/06/notifications-in-android-n.html)
