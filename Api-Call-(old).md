@@ -24,3 +24,25 @@ http://app.fh-erfurt.de:8080/fheapp/api/eah/news/1
 ![image](https://user-images.githubusercontent.com/87642253/174273230-ea9b9618-4a0c-4a0d-bead-fd7a61a033aa.png)
 
 
+## Räume
+### Abfrage aller Räume: 
+http://193.174.232.89:8080/fheapp/api/eah/timetable/rooms
+http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable/rooms 
+
+Anmerkung: In der Liste der Räume tauchen auch Einträge auf, in denen mehrere Räume genannt sind. Hier ist mir die Semantik nicht klar – ich ermittle die Raumnamen/-nummer aus der Veranstaltungsliste. Evtl. gibt es Veranstaltungen, die in mehreren Räumen gleichzeitig stattfinden.
+Hier wäre zu klären, wie wir damit umgehen. Bspw. könnte man diese Raumgruppen aufteilen und die Veranstaltung dann jeweils den Einzelräumen zuordnen. 
+
+Stand: Oktober 2021
+Noch eine Anmerkung dazu: Da ich, wie erwähnt nur Räume „kenne“, in denen zumindest 1x in der Zukunft eine Veranstaltung stattfindet, tauchen in der Liste der Räume natürlich all jene Räume nicht auf, die das gesamte Semester über frei sind.
+
+### Abfrage der Veranstaltungen in einem Raum:
+
+http://193.174.232.89:8080/fheapp/api/eah/timetable/rooms/<roomId>?size=5
+http:// app.fh-erfurt.de:8080/fheapp/api/eah/timetable/rooms/<roomId>?size=5 
+
+-	roomId: Name/Nummer des Raums aus vorheriger Abfrage
+-	size: Anzahl der maximal zurückgelieferten Veranstaltungen, Default ist 15
+
+Beispiel-Abfrage: 
+GET http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable/rooms/01.02.11?size=10
+
