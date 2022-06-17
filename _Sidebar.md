@@ -4,7 +4,7 @@
 - [Retrofit Implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
 
 # Help for developers
-- [Naming Convention](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
+- [Naming Conventions](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
 - [How to add or remove a feature](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/How-to-add-or-remove-a-feature)
 - [Structure Canteen](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
 - [Layout of a Push Notification](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Parts-of-a-Push-Notification)
