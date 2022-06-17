@@ -8,3 +8,4 @@
 - [How to add or remove a feature](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/How-to-add-or-remove-a-feature)
 - [Structure Canteen](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
 - [Layout of a Push Notification](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Parts-of-a-Push-Notification)
+- [My Schedule](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule)
