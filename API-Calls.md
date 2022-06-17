@@ -1,15 +1,48 @@
 # Fetch Study Programs, Semester and Study Groups
+[https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/list](https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/list)
 
-old: [http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable](http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable)
-
-Response in JSON, collapsed (left) and fully extended (right):
-![image](https://user-images.githubusercontent.com/87642253/168060504-5078e535-945b-422b-b731-c465e7055b61.png)
-
-neu: [https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/list](https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/list)
-
-![image](https://user-images.githubusercontent.com/87642253/168062083-634a830d-00d2-4db4-b934-3cd08ff58386.png)
+Response in JSON:   
+<img src=https://user-images.githubusercontent.com/87642253/174271913-41dab55d-296e-48e8-bae6-f2499e687509.png height="500">
 
 # Fetch Timetable
-A timetable is determined by its study group (in german called: Set). Thus, the study group id has to be specified in the API request.
+A timetable is determined by its study group (in german called "Set"). Thus, the study group id has to be specified in the API request. Note that this is an internal ID, not the former SPLUS ID.
 
-old: [http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable/events?timetableId={splusId}](http://app.fh-erfurt.de:8080/fheapp/api/eah/timetable/events?timetableId=SPLUS4E1511)
+[https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/{id}/detail](https://stundenplanung.eah-jena.de/api/mobileapp/v1/studentset/067F04BB255240A61F44C48A30D44A96/detail)
+
+Response in JSON, collapsed (left) and partionally extended (right):   
+<img src=https://user-images.githubusercontent.com/87642253/174274815-513336bb-83a9-4915-9071-c87d7b6ece9a.png width="700">
+
+# Fetch My Schedule
+For composition of My Schedule, the user can request all timetable events of a whole semester to subscribe them. The semester is specified by its id (called "pos id")
+
+[https://stundenplanung.eah-jena.de/api/mobileapp/v1/pos/{posId}](https://stundenplanung.eah-jena.de/api/mobileapp/v1/pos/D33590B4EA59CB23A68AF0FEA1B31685)
+
+Response in JSON, collapsed (left) and partionally extended (right):   
+<img src=https://user-images.githubusercontent.com/87642253/174270257-89547d2d-f9bc-469a-862d-5d334367358e.png width="700">
+
+# Fetch Canteen
+First, the available canteens are fetched to get the canteen IDs.
+[http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens/ ](http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens/ )
+
+Response in JSON:   
+<img src=https://user-images.githubusercontent.com/87642253/174275533-31994966-481d-482f-b377-b01d0502d060.png height="500">
+
+Second, the menu of a canteen can be fetched. Note that the information is provided by the Hochschule Erfurt by parsing the canteen's website.   
+[http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens/{canteenId}](http://app.fh-erfurt.de:8080/fheapp/api/eah/canteens/58)
+
+Response in JSON containing all future menus in a list (s. right) and thus have to be processed and filtered in the app:   
+<img src=https://user-images.githubusercontent.com/87642253/174276943-837c40c9-7bea-4e26-ae5b-a59e5e9087f6.png width="700">
+
+# Fetch Weather Data from EAH Weather Station
+[http://app.fh-erfurt.de:8080/fheapp/api/eah/weather](http://app.fh-erfurt.de:8080/fheapp/api/eah/weather)
+
+<img src=https://user-images.githubusercontent.com/87642253/174277665-4ef63193-ebeb-47ec-8560-eb6b10e2aefd.png width="300">
+
+# Notes EAH API
+*Ansprechpartner*
+Carsten: Ansprechpartner EAH-Server (Stand 2022)
+Katja Morgner-Pohl: Datenbank, Technik hinter dem Stundenplan
+
+*Dokumentation*
+[Dokumentation und bestehende API Requests](https://stundenplanung.eah-jena.de/api#/)
+
