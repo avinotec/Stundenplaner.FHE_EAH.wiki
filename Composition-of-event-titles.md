@@ -4,7 +4,7 @@ example: **WI/WIEC(BA)Ma/Ü/04.2**
 - _Ma_ -> subject
 - _/Ü_ -> exercise
 - _/04_ -> group (e.g. training or practical group  the study group belongs to), i. e. a subset of study groups; usually "01" for lectures
-- _.2_ -> special timetable change number (further explained in the following)
+- _.2_ -> special timetable change number (more details in the following)
 
 If a set of events, e.g. math exercise 9 am on Wednesdays, is changed to 11 am at the beginning of the semester, then the date of all events is simply changed inplace because all events of the set are concerned.
 If only one date in a set of events has changed, e.g. only the math exercise on xx.xx.xxxx is changed to 11 am, then this math exercise becomes a special date and thus a new entry is made for that event. Because the set of events of the math exercise (named "YY(YY)/Ma/Ü/01") is now splitted into subsets, the title of all original events on Wednesday 9 am is getting changed to "YY(YY)/Ma/Ü/01.1" (keeping their activityId) and the special event on xx.xx.xxxx 11 am is named "YY(YY)/Ma/Ü/01.2" (getting an own activityId).
