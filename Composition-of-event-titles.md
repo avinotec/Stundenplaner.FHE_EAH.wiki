@@ -19,6 +19,7 @@ Events with different timetable change numbers differ in their ID. Which means t
 
 If we want to check if any properties of an [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) has changed, we need to call the API requesting all activities via activityId we merged into this event series. In the response, we get the properties we can compare with the local ones. Moreover, we get a list of all activities/[event sets](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) that belong to the same module. This is looked after, thus, we can filter them by event series name (because the list contains all lectures, exercises, practicals, ... of the module) to get potential event sets that has been added but we do not know about yet because they got a different activityID.
 
-When cutting the event title, e. g. to remove the study program prefix, we need to know the regex pattern to parse. For that it is important to know that
+When cutting the event title, e. g. to remove the study program prefix, we need to know the regex pattern to parse it. For that it is important to know that
 - the study program prefix contains a "/" if the event is registered for multiple study programs, otherwise not. For example: "WI/WIEC(BA)" vs. "WI(BA)".
-- the subject can also contain a "/".
+- the subject title can also contain a "/" and other special characters.
+- ...
