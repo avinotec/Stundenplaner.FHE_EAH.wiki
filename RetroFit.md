@@ -5,7 +5,7 @@ A basic example of the RetroFit setup can be found [here](https://www.section.io
 In this article, we will explained the set up on the basis of `TimeTableResponse`. We use this to request a list of all EAH study programs including their semesters and the semester's study groups.
 
 ### Model class
-The model class will contain the fetched information, thus the structure and serialized names are required to match the field names in the retrieved JSON object. When parsing the JSON object, it is split into its levels meaning that we need a model class for each level. That can be `String`, `int`, `ArrayList`, `Map`, etc. or an individual class.
+The model class (in this project called VO (value object)) will contain the fetched information, thus the structure and serialized names are required to match the field names in the retrieved JSON object. When parsing the JSON object, it is split into its levels meaning that we need a model class for each level. That can be `String`, `int`, `ArrayList`, `Map`, etc. or an individual class.
 
 The first and second level of the JSON object requested looks like this:
 ```
