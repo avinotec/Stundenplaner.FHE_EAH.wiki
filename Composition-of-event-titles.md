@@ -7,7 +7,7 @@ example: **WI/WIEC(BA)Ma/Ü/04.2**
 - _.2_ -> special timetable change number (further explained in the following)
 
 If a set of events, e.g. math exercise 9 am on Wednesdays, is changed to 11 am at the beginning of the semester, then the date of all events is simply changed inplace because all events of the set are concerned.
-If only one date in a set of events has changed, e.g. only the math exercise on xx.xx.xxxx is changed to 11 am, then this math exercise becomes a special date and thus a new entry is made for that event. Because the set of events of the math exercise (named "YY(YY)/Ma/Ü/01") is now splitted into subsets, the title of all original events on Wednesday 9 am is getting changed to "YY(YY)/Ma/Ü/01.1" (with keeping their activityId) and the special event on xx.xx.xxxx 11 am is named "YY(YY)/Ma/Ü/01.2" (with getting an own activityId).
+If only one date in a set of events has changed, e.g. only the math exercise on xx.xx.xxxx is changed to 11 am, then this math exercise becomes a special date and thus a new entry is made for that event. Because the set of events of the math exercise (named "YY(YY)/Ma/Ü/01") is now splitted into subsets, the title of all original events on Wednesday 9 am is getting changed to "YY(YY)/Ma/Ü/01.1" (keeping their activityId) and the special event on xx.xx.xxxx 11 am is named "YY(YY)/Ma/Ü/01.2" (getting an own activityId).
 
 To make that clear, _/03.1_ and _/03.2_ correspond to the same set of study groups whereas _/04.1_ is a different one. In the suffix _/03.n_, _n_ indicates a time table change.
 
@@ -15,7 +15,7 @@ Ideally, an event has a persistent naming like "WI/WIEC(BA)Ma/Ü/04.n" or "WI/WI
 Furthermore, there are a lot of abbreviations for different types of event, such as: APL, B, E, Kon, Lehre, mdl. Prfg., P, PL, S, T, V, Ü, Wdh.-Prfg., Wdh.-APL.
 
 ### Challenges
-Events with different timetable change numbers differ in their ID. Which means that events belonging to the same [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) like a math practise, can get different IDs. This is why we need to manually merge the events into one event series based on their title.
+Events with different timetable change numbers differ in their ID. Which means that events belonging to the same [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) like a math excercise, can get different IDs. This is why we need to manually merge the events into one event series based on their title.
 
 If we want to check if any properties of an [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) has changed, we need to call the API requesting all activities via activityId we merged into this event series. In the response, we get the properties we can compare with the local ones. Moreover, we get a list of all activities/[event sets](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) that belong to the same module. This is looked after, thus, we can filter them by event series name (because the list contains all lectures, exercises, practicals, ... of the module) to get potential event sets that has been added but we do not know about yet because they got a different activityID.
 
