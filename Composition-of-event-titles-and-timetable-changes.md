@@ -1,14 +1,14 @@
 # How Event Titles are composed
 example: **WI/WIEC(BA)Ma/Ü/04.2**
-- _WI/WIEC(BA)_ -> study program (Bachelor)
-- _Ma_ -> subject
-- _/Ü_ -> exercise
-- _/04_ -> group (e.g. training or practical group  the study group belongs to), i. e. a subset of study groups; usually "01" for lectures
+- _WI/WIEC(BA)_ -> abbreviation study program and degree in brackets (Bachelor or Master)
+- _Ma_ -> abbreviation of module
+- _/Ü_ -> abbreviation of event type (Ü = exercise, V = lecture, P = practical, more types in the following)
+- _/04_ -> group (e.g. training or practical group the study group belongs to), i. e. a subset of study groups; usually "01" for lectures
 - _.2_ -> special timetable change number (more details under *TimeTableChange*)
 
 To make that clear, _/03.1_ and _/03.2_ correspond to the same set of study groups whereas _/04.1_ is a different one. In the suffix _/03.n_, _n_ indicates a time table change.
 
-Ideally, an event has a persistent naming like "WI/WIEC(BA)Ma/Ü/04.n" or "WI/WIEC(BA)Ma/Ü/04" if no changes or additional dates occured. But the structures of the study program title, study program degree, etc. can differ and has to be carefully watched when applying regex on event titles.
+Ideally, an event has a persistent naming like "WI/WIEC(BA)Ma/Ü/04.n" or "WI/WIEC(BA)Ma/Ü/04" if no changes or additional dates occured. But the structures of the study program title, study program degree, etc. can differ and has to be carefully watched when applying regex on event titles. For example, there is a special case when study groups are joined for an exceptional date, then the group number is combined to "01_02" or "01_04" in the event title of this date (assumed number of first group is 01, number of second group is 02 or 04).
 Furthermore, there are a lot of abbreviations for different types of event, such as: APL, B, E, Kon, Lehre, mdl. Prfg., P, PL, S, T, V, Ü, Wdh.-Prfg., Wdh.-APL.
 
 ### Challenges
@@ -27,4 +27,4 @@ If only one date in a set of events has changed, e.g. only the math exercise on 
 If the set of study groups of an eventset is changed, e.g. because less students attended and study groups 1 and 2 got merged into a new study group 3, then just the set of study groups stored in the activity is changed. Title and Id of the activity stay unchanged.
 
 ### Challenges
-If we want to check if any properties of an [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) has changed, we need to call the API requesting each modules that we took activities from and merged into the event series. For a certain moduleId, we get a list of all activities/[event sets](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) that belong to the same module. This is looked after, thus, we can filter them by event series name (needs to be filtered because the list contains all lectures, exercises, practicals, ... of the module) to get all event sets of the eventseries including event sets that have been added but we do not know about yet because they got a new activityID. This data we can compare with local data and detect timetable changes.
+If we want to check if any properties of an [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) has changed, we need to call the API requesting the whole module that we took activities from and merged into the event series. For a certain moduleId, we get a list of all activities/[event sets](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) that belong to the same module. This is looked after and **an activity is always only assigned to one module** (although it theoretically belongs to multiple modules e.g. "AO(BA)Math 1", "XX(BA)Math" and "WI(BA)Basics Math", all eventsets of the module are only assigned to one e.g. "XX(BA)Math"). Thus, we can filter those activities of a module by event series name (needs to be filtered because the list contains all lectures, exercises, practicals, ... of the module) to get all event sets of the event series including event sets that have been added but we do not know about yet because they got a new activityID. We can safely use the event series name for that because event sets with equal base titles ({study program}({degree}){module}) always are assigned to the same module (note, that the study program prefix is important). We can compare this fetched data with the local data and detect timetable changes.
