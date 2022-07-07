@@ -9,7 +9,7 @@ example: **WI/WIEC(BA)Ma/Ü/04.2**
 To make that clear, _/03.1_ and _/03.2_ correspond to the same set of study groups whereas _/04.1_ is a different one. In the suffix _/03.n_, _n_ indicates a time table change.
 
 Ideally, an event has a persistent naming like "WI/WIEC(BA)Ma/Ü/04.n" or "WI/WIEC(BA)Ma/Ü/04" if no changes or additional dates occured. But the structures of the study program title, study program degree, etc. can differ and has to be carefully watched when applying regex on event titles. For example, there is a special case when study groups are joined for an exceptional date, then the group number is combined to "01_02" or "01_04" in the event title of this date (assumed number of first group is 01, number of second group is 02 or 04).
-Furthermore, there are a lot of abbreviations for different types of event, such as: APL, B, E, Kon, Lehre, mdl. Prfg., P, PL, S, T, V, Ü, Wdh.-Prfg., Wdh.-APL.
+Furthermore, there are a lot of abbreviations for different types of event, such as: `APL, B, E, Kon, Lehre, mdl. Prfg., P, PL, S, T, V, Ü, Wdh.-Prfg., Wdh.-APL`.
 
 ### Challenges
 Events with different timetable change numbers differ in their ID. Which means that events belonging to the same [event series](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule#eventseries-vs-eventset) like a math excercise, can get different IDs. This is why we need to manually merge the events into one event series based on their title.
