@@ -1,8 +1,9 @@
 # Docs
 - [API Calls](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/API-Calls)
+- [Weather Station of the EAH](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Weather-Station-of-the-EAH)
 - [Composition of Event Titles and Timetable Changes](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Composition-of-event-titles-and-timetable-changes)
-- [Retrofit Implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
 - [EAH App as PWA](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/EAH-App-as-PWA)
+- [Retrofit Implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
 
 # Help for developers
 - [Naming Conventions](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
