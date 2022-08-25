@@ -1,0 +1,1 @@
+[http://wi-srv7.wi.eah-jena.de/api/fcm_register_user.php?os=android](http://wi-srv7.wi.eah-jena.de/api/fcm_register_user.php?os=android)
