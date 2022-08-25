@@ -4,6 +4,7 @@
 - [Composition of Event Titles and Timetable Changes](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Composition-of-event-titles-and-timetable-changes)
 - [EAH App as PWA](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/EAH-App-as-PWA)
 - [Retrofit Implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
+- [Notes about Push Notifications](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Push-Notifications)
 
 # Help for developers
 - [Naming Conventions](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
