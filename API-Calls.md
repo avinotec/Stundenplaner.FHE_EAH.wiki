@@ -12,7 +12,7 @@ A timetable is determined by its study group (in german called "Set"). Thus, the
 Response in JSON, collapsed (left) and partionally extended (right):   
 <img src=https://user-images.githubusercontent.com/87642253/174274815-513336bb-83a9-4915-9071-c87d7b6ece9a.png width="700">
 
-# Fetch My Schedule
+# Fetch Events for My Schedule Composition
 For composition of My Schedule, the user can request all timetable events of a whole semester to subscribe them. The semester is specified by its id (called "pos id")
 
 [https://stundenplanung.eah-jena.de/api/mobileapp/v1/pos/{posId}](https://stundenplanung.eah-jena.de/api/mobileapp/v1/pos/D33590B4EA59CB23A68AF0FEA1B31685)
@@ -37,6 +37,16 @@ Response in JSON containing all future menus in a list (s. right) and thus have 
 [http://app.fh-erfurt.de:8080/fheapp/api/eah/weather](http://app.fh-erfurt.de:8080/fheapp/api/eah/weather)
 
 <img src=https://user-images.githubusercontent.com/87642253/174277665-4ef63193-ebeb-47ec-8560-eb6b10e2aefd.png width="300">
+
+# Fetch My Schedule Updates
+Events are fetched by module. For each module id, the event sets of the module are fetched via [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/{id}](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/B10658B3A08B4D07E0E8367466D55492). Data of the event sets are then processed and compared to the local event sets of th subscribed event series' to detect changes.
+
+### Frontend
+The module IDs are collected from the subscribed event series'.
+
+### Backend
+In order to detect changes for all app user, all available module IDs are fetched by [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module).   
+To not spend unnecessary ressources, data of the fetched event sets are not compared in detail, only the checksum of the event set's data fetched in [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/{id}](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/B10658B3A08B4D07E0E8367466D55492) is used.
 
 # Notes EAH API
 *Ansprechpartner*
