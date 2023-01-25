@@ -26,4 +26,4 @@ The example feature is called "example".
 - add feature to drawer by adding ` if(Features.EXAMPLE) { list.add(new DraweItem(Features.FeatureId.EXAMPLE, getFeatureTitle(Features.FeatureId.EXAMPLE))); }` to getFeaturedItems() and `case Features.FeatureId.EXAMPLE: stringRes = R.string.drawer_example; break;` to getFeatureTitle()
 
 **`DrawerAdapter.java`**:
-- if wanted, add a divider under the name of the feature in the drawer by adding `|| FeatureProvider.getFeatureTitle(Features.FeatureId.EXAMPLE).equals(label)` to the if-clause
+- if wanted, add a separator line under the name of the feature in the drawer by adding `|| FeatureProvider.getFeatureTitle(Features.FeatureId.EXAMPLE).equals(label)` to the if-clause
