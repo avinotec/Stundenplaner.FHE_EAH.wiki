@@ -1,3 +1,5 @@
+Since spring 2023, the events of My Schedule can be synchronized to a calendar on the user's phone.
+
 # PreferenceScreen
 User can access the settings of the calendar synchronization and enable it in the settings of My Schedule. For this reason, the settings were turned into a PreferenceScreen. Further information about preferences, preference categories, etc.: [Android Developer](https://developer.android.com/develop/ui/views/components/settings/organize-your-settings). The preferences are organized in [MySchedulePreferenceFragment](https://github.com/avinotec/Stundenplaner.FHE_EAH/blob/master/app/fhemobile/src/main/java/de/fhe/fhemobile/fragments/myschedule/MySchedulePreferencesFragment.java) which also holds the setup and initialization of all calendar sync related buttons.
 
