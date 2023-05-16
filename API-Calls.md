@@ -45,12 +45,12 @@ Events are fetched by module. For each module id, the event sets of the module a
 The module IDs are collected from the subscribed event series'.
 
 ### Backend
-In order to detect changes for all app user, all available module IDs are fetched by [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module).   
+In order to detect changes for all app user, all available module IDs are fetched by [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module).<br>   
 To not spend unnecessary ressources, data of the fetched event sets are not compared in detail, only the checksum of the event set's data fetched in [https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/{id}](https://stundenplanung.eah-jena.de/api/mobileapp/v1/module/B10658B3A08B4D07E0E8367466D55492) is used.
 
 # Notes EAH API
-*Ansprechpartner*
-Carsten: Ansprechpartner EAH-Server (Stand 2022)
+*Ansprechpartner* <br>
+Carsten: Ansprechpartner EAH-Server (Stand 2022) <br>
 Katja Morgner-Pohl: Datenbank, Technik hinter dem Stundenplan
 
 *Dokumentation*
