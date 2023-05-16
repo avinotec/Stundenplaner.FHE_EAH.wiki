@@ -5,6 +5,7 @@
 - [EAH App as PWA](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/EAH-App-as-PWA)
 - [Retrofit Implementation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/RetroFit)
 - [Notes about Push Notifications](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Push-Notifications)
+- [Notes Calendar Synchronization of My Schedule](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Calendar-Synchronisation)
 
 # Help for developers
 - [Naming Conventions](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
