@@ -13,4 +13,4 @@
 - [Layout of a Push Notification](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Layout-of-a-Push-Notification)
 - [My Schedule](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/My-Schedule)
 - [Notes Calendar Synchronization of My Schedule](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Calendar-Synchronisation)
-- [NOted Canteen Card Balance](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen-Card-Balance)
+- [Notes Canteen Card Balance](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen-Card-Balance)
