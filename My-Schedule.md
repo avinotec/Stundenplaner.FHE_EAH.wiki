@@ -2,10 +2,10 @@
 1. Calendar View
 <img src=https://user-images.githubusercontent.com/87642253/174280744-524b7443-5c34-42db-95f6-7957c66883fb.png width="200">
 
-2. Settings (to manage the subscribed courses)
+2. Overview (to manage the subscribed courses)
 <img src=https://user-images.githubusercontent.com/87642253/174281088-0fe0a9ea-ccc7-4454-9dc8-501dc5547782.png width="200">
 
-3. Dialog in Settings (to add new courses to subscription)
+3. Dialog (to add new courses to subscription)
 <img src=https://user-images.githubusercontent.com/87642253/174281216-e1f19289-743e-4b18-bd83-c63c844bd693.png width="200">
 
 
