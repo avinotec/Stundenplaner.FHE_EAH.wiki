@@ -22,5 +22,9 @@ We have to build variants: release and debug <br>
 <img src=https://github.com/avinotec/Stundenplaner.FHE_EAH/assets/87642253/43df2ac4-f42b-4fc3-a635-79f82962cfe1 width="400">
 
 
-### TODO: Git token
+### Git Token
+To be able to push your commits to the repository, you need to log in with your GitHub account. To do so you go to Setting > Version Control > Github and press the little plus icon. Choose "Log In with Token". <br>
+<img src=https://github.com/avinotec/Stundenplaner.FHE_EAH/assets/87642253/2b0df319-a2a5-472a-95de-065463b33230 height="300">
+
+To get your personal GitHub token, you need to follow [this instruction](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-fine-grained-personal-access-token). It tells you to go to your Settings at github.com and to Developer Settings at the very bottom where you can create a new token (classic) under Personal Access Token.
 
