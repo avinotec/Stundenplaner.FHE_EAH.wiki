@@ -23,7 +23,7 @@ cr.update(updateUri, values, null, null);
 scheduleEvent.setChangedSinceLastCalSync(false);
 ```
 ### Method syncMySchedule()
-The methods iterates of every MyScheduleEventVo of every subscribed event series. The id of the calendar chosen for synchronization is loaded from the Shared Preferences. In `syncEventSeries()` each MyScheduleEventVo with `changedSinceLastCalSync == true` is synchronized. If it already holds a calendar event id, this event is updated. If not, the calendar entry is created. <br>
+The method iterates of every MyScheduleEventVo of every subscribed event series. The id of the calendar chosen for synchronization is loaded from the Shared Preferences. In `syncEventSeries()` each MyScheduleEventVo with `changedSinceLastCalSync == true` is synchronized. If it already holds a calendar event id, this event is updated. If not, the calendar entry is created. <br>
 The method `syncMySchedule()` needs to be synchronized to avoid Threads executing the synchronization in parallel because parallel execution has not been considered while developing and thus is not save.
 
 ### CalendarModel as EventDispatcher
