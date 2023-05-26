@@ -24,10 +24,10 @@ scheduleEvent.setChangedSinceLastCalSync(false);
 ```
 ### Method syncMySchedule()
 The method iterates of every MyScheduleEventVo of every subscribed event series. The id of the calendar chosen for synchronization is loaded from the Shared Preferences. In `syncEventSeries()` each MyScheduleEventVo with `changedSinceLastCalSync == true` is synchronized. If it already holds a calendar event id, this event is updated. If not, the calendar entry is created. <br>
-The method `syncMySchedule()` needs to be synchronized to avoid Threads executing the synchronization in parallel because parallel execution has not been considered while developing and thus is not save.
+The method `syncMySchedule()` needs to be synchronized to avoid threads executing the synchronization in parallel. Parallel execution has not been considered while developing and thus is not save.
 
 ### CalendarModel as EventDispatcher
 The CalendarModel class extends `EventDispatcher` to enable it to receive and handle events. If the calendar that has been chosen for synchronisation is deleted (because the user used the delete-a-calendar-button/functionality of the app) a corresponding [event](https://github.com/avinotec/Stundenplaner.FHE_EAH/blob/master/app/fhemobile/src/main/java/de/fhe/fhemobile/events/CalendarSyncEvent.java) is fired and processed by the listener specified in `MyPreferenceFragment`. Leading to certain buttons or switches and their descriptions beeing updated.
 
 # CalendarSynchronisationBackgroundTask
-[CalendarSynchronisationBackgroundTask](https://github.com/avinotec/Stundenplaner.FHE_EAH/blob/master/app/fhemobile/src/main/java/de/fhe/fhemobile/services/CalendarSynchronizationBackgroundTask.java) is a `Runnable` to run `CalendarModel.syncMySchedule()`. To run it periodically a [Future](https://developer.android.com/reference/java/util/concurrent/ScheduledFuture) instance is scheduled and executed via a [ScheduledExecutorService](https://developer.android.com/reference/java/util/concurrent/ScheduledExecutorService).
+[CalendarSynchronisationBackgroundTask](https://github.com/avinotec/Stundenplaner.FHE_EAH/blob/master/app/fhemobile/src/main/java/de/fhe/fhemobile/services/CalendarSynchronizationBackgroundTask.java) is a `Runnable` to run `CalendarModel.syncMySchedule()`. To run it periodically, a [Future](https://developer.android.com/reference/java/util/concurrent/ScheduledFuture) instance is scheduled and executed via a [ScheduledExecutorService](https://developer.android.com/reference/java/util/concurrent/ScheduledExecutorService).
