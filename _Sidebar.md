@@ -7,6 +7,7 @@
 - [Notes about Push Notifications](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Push-Notifications)
 
 # Help for developers
+- [How to set up Android Studio](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Einrichtung-Android-Studio)
 - [Naming Conventions](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Naming-Convention)
 - [How to add or remove a feature](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/How-to-add-or-remove-a-feature)
 - [Structure Canteen](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen)
