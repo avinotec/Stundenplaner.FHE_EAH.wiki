@@ -16,3 +16,4 @@
 - [Calendar Synchronization of My Schedule](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Calendar-Synchronisation)
 - [Canteen Card Balance](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Canteen-Card-Balance)
 - [Campus Navigation](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Hinweise-und-Notizen-zum-Feature-Campus-Navigation)
+- [Frontend and Backend of Timetable Change Detection](https://github.com/avinotec/Stundenplaner.FHE_EAH/wiki/Timetable-changes-(Frontend-and-Backend))
