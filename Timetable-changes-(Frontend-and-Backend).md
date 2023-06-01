@@ -1,5 +1,6 @@
-### Files
-Files and their main functions.
+Link to Backend Server: [https://wi-srv7.wi.eah-jena.de](https://wi-srv7.wi.eah-jena.de)
+
+### Files and their main functions
 
 **Frontend (Android-App)**
 - [`PushNotificationService`](https://github.com/avinotec/Stundenplaner.FHE_EAH/blob/master/app/fhemobile/src/main/java/de/fhe/fhemobile/services/PushNotificationService.java)
