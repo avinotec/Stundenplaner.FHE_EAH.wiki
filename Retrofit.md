@@ -1,5 +1,5 @@
 # Set up
-A basic example of the RetroFit setup can be found [here](https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/).
+A basic example of the Retrofit setup can be found [here](https://www.section.io/engineering-education/making-api-requests-using-retrofit-android/).
 
 
 In this article, we will explained the set up on the basis of `TimeTableResponse`. We use this to request a list of all EAH study programs including their semesters and the semester's study groups.
