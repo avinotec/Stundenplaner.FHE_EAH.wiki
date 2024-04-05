@@ -17,3 +17,18 @@ For testing with the API we recommend using something like [Postman](https://www
 The pixelated bit is where you have to place your `[API_TOKEN]`.
 
 ## Endpoints
+Currently known:
+```bash
+# base path (append an endpoint to this url)
+https://stundenplan.eah-jena.de/moses/api/v1/
+
+# endpoints:
+calveranstaltung/
+gebaeude/
+raum/
+studiengang?name=Commerce
+stupo/
+verlaufsplanzuordnung/
+buchungsgruppe/
+fachsemesterzuordnung/
+```
