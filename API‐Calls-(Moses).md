@@ -30,5 +30,6 @@ studiengang?name=Commerce
 stupo/
 verlaufsplanzuordnung/
 buchungsgruppe/
+buchung/
 fachsemesterzuordnung/
 ```
